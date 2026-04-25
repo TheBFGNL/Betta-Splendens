@@ -1,4 +1,4 @@
-#!/usr/bin/sh
+#!/usr/bin/bash
 
-poetry install
-poetry env activate >> ~/.bashrc
+# Disable creation of vitrual env
+poetry config virtualenvs.create false

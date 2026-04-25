@@ -1,0 +1,24 @@
+[project]
+name = "betta-splendens"
+version = "0.1.0"
+description = "Backend for betta-splendens, an application to copy backup files from different sources to Google Drive"
+authors = [
+    {name = "Matthijs de Jong",email = "m.d.jong@gmail.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard] (>=0.135.1,<0.136.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ruff (>=0.15.6,<0.16.0)"
+]
+
+[tool.fastapi]
+entry-point = "backend.main:app"
